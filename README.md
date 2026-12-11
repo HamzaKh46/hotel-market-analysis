@@ -46,7 +46,12 @@ pip install -r requirements.txt
 jupyter notebook hotel_data_analysis.ipynb
 ```
 
-> **Note:** the original data files (`pricing_data_(5).csv` and `hotels_information_(6).csv`) are not included in this repository. All outputs, charts and results are saved in the notebook, so the full analysis can be viewed directly on GitHub.
+The data files are included in the repo:
+
+| File | Contents |
+|------|----------|
+| `pricing_data_(5).csv` | 25,380 daily price records: arrival date, lead time, room, meal type, refundable / non-refundable price, sold-out flag |
+| `hotels_information_(6).csv` | 282 hotels: name, review score, stars, latitude / longitude, room count |
 
 ## Tech stack
 
